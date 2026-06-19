@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Login | Zenith Scholars</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .portal-bg {
+            background: linear-gradient(135deg, rgba(20, 108, 67, 0.8), rgba(212, 175, 55, 0.8)), url('https://placehold.co/1920x1080/2c3e50/ffffff?text=Portal+Background') center/cover;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 100px 20px 50px; /* offset for sticky header */
+        }
+        .portal-container {
+            background: var(--bg-white);
+            width: 100%;
+            max-width: 500px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-hover);
+            overflow: hidden;
+        }
+        .portal-header {
+            background: var(--primary-green);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .portal-header h2 {
+            color: white;
+            margin-bottom: 5px;
+        }
+        .portal-tabs {
+            display: flex;
+            border-bottom: 1px solid var(--bg-gray);
+        }
+        .portal-tab {
+            flex: 1;
+            padding: 15px 0;
+            text-align: center;
+            background: var(--bg-light);
+            cursor: pointer;
+            font-weight: 500;
+            transition: var(--transition-normal);
+        }
+        .portal-tab.active {
+            background: var(--bg-white);
+            color: var(--primary-green);
+            border-bottom: 3px solid var(--primary-green);
+        }
+        .portal-body {
+            padding: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+        }
+        .form-control:focus {
+            border-color: var(--primary-green);
+            outline: none;
+        }
+        .password-toggle {
+            position: absolute;
+            right: 15px;
+            top: 40px;
+            cursor: pointer;
+            color: var(--text-light);
+        }
+        .portal-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            font-size: 0.9rem;
+        }
+        .portal-options label {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+        }
+        .portal-options a {
+            color: var(--primary-green);
+        }
+        .portal-options a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Zenith Scholars</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Admissions <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="admissions.html">Admission Process</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="academics.html" class="nav-link">Academics</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Pages <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="news.html">News</a></li>
+                            <li><a href="events.html">Events</a></li>
+                            <li><a href="staff.html">Staff Directory</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link active">Portal <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="portal.html" class="active">Login</a></li>
+                            <li><a href="results.html">Results Checker</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="hamburger" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Portal Section -->
+    <div class="portal-bg fade-in">
+        <div class="portal-container">
+            <div class="portal-header">
+                <h2><i class="fa-solid fa-right-to-bracket"></i> Zenith Portal</h2>
+                <p>Login to access your dashboard</p>
+            </div>
+            
+            <div class="portal-tabs">
+                <div class="portal-tab active" data-role="student">Student</div>
+                <div class="portal-tab" data-role="staff">Staff</div>
+                <div class="portal-tab" data-role="parent">Parent</div>
+            </div>
+
+            <div class="portal-body">
+                <form id="loginForm" onsubmit="event.preventDefault(); alert('Login feature is currently in demo mode. No backend connected.');">
+                    <div class="form-group">
+                        <label id="usernameLabel" for="username">Student ID</label>
+                        <input type="text" id="username" class="form-control" required placeholder="Enter ID">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" class="form-control" required placeholder="Enter Password">
+                        <span class="password-toggle toggle-password" data-target="password">
+                            <i class="fa-regular fa-eye"></i>
+                        </span>
+                    </div>
+                    <div class="portal-options">
+                        <label>
+                            <input type="checkbox"> Remember Me
+                        </label>
+                        <a href="#" onclick="alert('Forgot password feature coming soon.'); return false;">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: var(--radius-sm); padding: 15px;">Login securely <i class="fa-solid fa-lock"></i></button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/script.js"></script>
+    <script>
+        // Portal Tab Switching Logic
+        const tabs = document.querySelectorAll('.portal-tab');
+        const usernameLabel = document.getElementById('usernameLabel');
+        const usernameInput = document.getElementById('username');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                const role = tab.getAttribute('data-role');
+                if(role === 'student') {
+                    usernameLabel.innerText = 'Student ID';
+                    usernameInput.placeholder = 'e.g. ZS/26/001';
+                } else if(role === 'staff') {
+                    usernameLabel.innerText = 'Staff ID or Email';
+                    usernameInput.placeholder = 'Enter Staff ID';
+                } else if(role === 'parent') {
+                    usernameLabel.innerText = 'Parent Email or Phone';
+                    usernameInput.placeholder = 'Enter Email or Phone';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

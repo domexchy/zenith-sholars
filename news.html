@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Updates | Zenith Scholars</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .news-page-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+        }
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 50px;
+        }
+        .page-link {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: var(--radius-sm);
+            background: var(--bg-white);
+            border: 1px solid var(--bg-gray);
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+        .page-link.active, .page-link:hover {
+            background: var(--primary-green);
+            color: var(--text-white);
+            border-color: var(--primary-green);
+        }
+        .sidebar-widget {
+            background: var(--bg-white);
+            padding: 25px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 30px;
+        }
+        .sidebar-widget h3 {
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--secondary-gold);
+            display: inline-block;
+        }
+        .category-list li {
+            margin-bottom: 12px;
+        }
+        .category-list a {
+            display: flex;
+            justify-content: space-between;
+            color: var(--text-gray);
+        }
+        .category-list a:hover {
+            color: var(--primary-green);
+        }
+        .sidebar-search input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: var(--radius-sm);
+            margin-bottom: 10px;
+        }
+        @media screen and (max-width: 991px) {
+            .news-page-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Zenith Scholars</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Admissions <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="admissions.html">Admission Process</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="academics.html" class="nav-link">Academics</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link active">Pages <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="news.html">News</a></li>
+                            <li><a href="events.html">Events</a></li>
+                            <li><a href="staff.html">Staff Directory</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Portal <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="portal.html">Login</a></li>
+                            <li><a href="results.html">Results Checker</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="hamburger" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <div class="page-hero">
+        <div class="container fade-in">
+            <h1>School News</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fa-solid fa-angle-right"></i> <span>News</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- News Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="news-page-grid">
+                
+                <!-- Main Content -->
+                <div class="news-main">
+                    <div class="news-card card" style="margin-bottom: 30px;">
+                        <img src="https://placehold.co/800x400/2c3e50/ffffff?text=Science+Fair" alt="News Image">
+                        <div style="padding: 25px;">
+                            <span style="color: var(--primary-green); font-weight: 500; font-size: 0.9rem;"><i class="fa-regular fa-calendar"></i> Oct 15, 2026</span>
+                            <h3 style="margin: 10px 0;"><a href="#">Annual Science Fair Winners Announced</a></h3>
+                            <p>Our students showcased incredible innovation at this year's Science Fair. Congratulations to the winning teams who demonstrated exceptional problem-solving skills...</p>
+                            <a href="#" class="btn btn-primary" style="margin-top: 15px; padding: 8px 20px;">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card card" style="margin-bottom: 30px;">
+                        <img src="https://placehold.co/800x400/D4AF37/ffffff?text=Sports+Day" alt="News Image">
+                        <div style="padding: 25px;">
+                            <span style="color: var(--primary-green); font-weight: 500; font-size: 0.9rem;"><i class="fa-regular fa-calendar"></i> Oct 02, 2026</span>
+                            <h3 style="margin: 10px 0;"><a href="#">Inter-House Sports Competition 2026</a></h3>
+                            <p>Green House took the trophy in an exciting finale against Gold House during our annual sports meet. The atmosphere was electric with parents cheering on the athletes...</p>
+                            <a href="#" class="btn btn-primary" style="margin-top: 15px; padding: 8px 20px;">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card card" style="margin-bottom: 30px;">
+                        <img src="https://placehold.co/800x400/146C43/ffffff?text=Debate+Club" alt="News Image">
+                        <div style="padding: 25px;">
+                            <span style="color: var(--primary-green); font-weight: 500; font-size: 0.9rem;"><i class="fa-regular fa-calendar"></i> Sep 20, 2026</span>
+                            <h3 style="margin: 10px 0;"><a href="#">Zenith Debate Team Wins Regionals</a></h3>
+                            <p>Our senior debate team brought home the regional championship trophy after a tough competition focusing on climate change policies...</p>
+                            <a href="#" class="btn btn-primary" style="margin-top: 15px; padding: 8px 20px;">Read More</a>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <a href="#" class="page-link"><i class="fa-solid fa-angle-left"></i></a>
+                        <a href="#" class="page-link active">1</a>
+                        <a href="#" class="page-link">2</a>
+                        <a href="#" class="page-link">3</a>
+                        <a href="#" class="page-link"><i class="fa-solid fa-angle-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="news-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Search News</h3>
+                        <div class="sidebar-search">
+                            <input type="text" placeholder="Search...">
+                            <button class="btn btn-primary" style="width: 100%;">Search</button>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Categories</h3>
+                        <ul class="category-list">
+                            <li><a href="#">Academic <span>(12)</span></a></li>
+                            <li><a href="#">Sports <span>(8)</span></a></li>
+                            <li><a href="#">Events <span>(15)</span></a></li>
+                            <li><a href="#">Announcements <span>(5)</span></a></li>
+                            <li><a href="#">Achievements <span>(10)</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span>Zenith Scholars</span>
+                    </a>
+                    <p>Empowering minds and shaping the future through quality education.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zenith Scholars. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top -->
+    <div class="scroll-top"><i class="fa-solid fa-arrow-up"></i></div>
+
+    <!-- Scripts -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results Checker | Zenith Scholars</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .result-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--bg-white);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: var(--radius-sm);
+            background: var(--bg-white);
+        }
+        .result-card {
+            display: none; /* hidden by default */
+            margin-top: 40px;
+            border: 2px dashed var(--primary-green);
+            padding: 30px;
+            border-radius: var(--radius-md);
+            background: var(--bg-light);
+            text-align: center;
+            animation: fadeIn 0.5s ease;
+        }
+        .result-card h3 {
+            color: var(--primary-green);
+            margin-bottom: 10px;
+        }
+        .grades-table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+        .grades-table th, .grades-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+        }
+        .grades-table th {
+            background: var(--primary-green);
+            color: white;
+        }
+        @media screen and (max-width: 768px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Zenith Scholars</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Admissions <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="admissions.html">Admission Process</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="academics.html" class="nav-link">Academics</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Pages <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="news.html">News</a></li>
+                            <li><a href="events.html">Events</a></li>
+                            <li><a href="staff.html">Staff Directory</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link active">Portal <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="portal.html">Login</a></li>
+                            <li><a href="results.html" class="active">Results Checker</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="hamburger" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <div class="page-hero">
+        <div class="container fade-in">
+            <h1>Results Checker</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fa-solid fa-angle-right"></i> <span>Results Checker</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checker Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="result-container">
+                <div class="section-title">
+                    <h2 style="font-size: 2rem;">Check Student Result</h2>
+                    <p>Enter your details to view your terminal examination results.</p>
+                </div>
+                
+                <form id="resultForm" onsubmit="showDummyResult(event)">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Student ID</label>
+                            <input type="text" class="form-control" required placeholder="e.g. ZS/2026/001">
+                        </div>
+                        <div class="form-group">
+                            <label>Exam Session</label>
+                            <select class="form-control" required>
+                                <option value="">-- Select Session --</option>
+                                <option value="2025/2026">2025/2026</option>
+                                <option value="2024/2025">2024/2025</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Term</label>
+                            <select class="form-control" required>
+                                <option value="">-- Select Term --</option>
+                                <option value="1">First Term</option>
+                                <option value="2">Second Term</option>
+                                <option value="3">Third Term</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Class</label>
+                            <select class="form-control" required>
+                                <option value="">-- Select Class --</option>
+                                <option value="JSS1">JSS 1</option>
+                                <option value="JSS2">JSS 2</option>
+                                <option value="JSS3">JSS 3</option>
+                                <option value="SSS1">SSS 1</option>
+                                <option value="SSS2">SSS 2</option>
+                                <option value="SSS3">SSS 3</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div style="text-align: center; margin-top: 10px;">
+                        <button type="submit" class="btn btn-primary" style="padding: 12px 40px;"><i class="fa-solid fa-search"></i> Check Result</button>
+                    </div>
+                </form>
+
+                <!-- Dummy Result Card (Hidden by default) -->
+                <div class="result-card" id="resultCard">
+                    <i class="fa-solid fa-file-invoice" style="font-size: 3rem; color: var(--secondary-gold); margin-bottom: 15px;"></i>
+                    <h3>Student Result Slip</h3>
+                    <p><strong>Name:</strong> John Doe | <strong>Class:</strong> SSS 2 | <strong>Term:</strong> First Term</p>
+                    
+                    <table class="grades-table">
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>Score</th>
+                                <th>Grade</th>
+                                <th>Remarks</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Mathematics</td>
+                                <td>85</td>
+                                <td>A</td>
+                                <td>Excellent</td>
+                            </tr>
+                            <tr>
+                                <td>English Language</td>
+                                <td>78</td>
+                                <td>B</td>
+                                <td>Very Good</td>
+                            </tr>
+                            <tr>
+                                <td>Physics</td>
+                                <td>92</td>
+                                <td>A+</td>
+                                <td>Outstanding</td>
+                            </tr>
+                            <tr>
+                                <td>Chemistry</td>
+                                <td>88</td>
+                                <td>A</td>
+                                <td>Excellent</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <button class="btn btn-secondary" style="margin-top: 20px;" onclick="window.print()">Print Result</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span>Zenith Scholars</span>
+                    </a>
+                    <p>Empowering minds and shaping the future through quality education.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zenith Scholars. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/script.js"></script>
+    <script>
+        function showDummyResult(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Checking...';
+            
+            setTimeout(() => {
+                document.getElementById('resultCard').style.display = 'block';
+                btn.innerHTML = '<i class="fa-solid fa-search"></i> Check Result';
+            }, 1500); // Simulate network request
+        }
+    </script>
+</body>
+</html>

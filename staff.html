@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Staff | Zenith Scholars</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .staff-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .staff-card {
+            background: var(--bg-white);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+            transition: var(--transition-normal);
+        }
+        .staff-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-md);
+        }
+        .staff-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 3px solid var(--secondary-gold);
+        }
+        .staff-info {
+            padding: 20px;
+        }
+        .staff-name {
+            font-size: 1.2rem;
+            color: var(--primary-green);
+            margin-bottom: 5px;
+        }
+        .staff-role {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+        .staff-social {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        .staff-social a {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background: var(--bg-light);
+            color: var(--primary-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-normal);
+        }
+        .staff-social a:hover {
+            background: var(--primary-green);
+            color: var(--text-white);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Zenith Scholars</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Admissions <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="admissions.html">Admission Process</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="academics.html" class="nav-link">Academics</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link active">Pages <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="news.html">News</a></li>
+                            <li><a href="events.html">Events</a></li>
+                            <li><a href="staff.html">Staff Directory</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Portal <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="portal.html">Login</a></li>
+                            <li><a href="results.html">Results Checker</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="hamburger" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <div class="page-hero">
+        <div class="container fade-in">
+            <h1>Staff Directory</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fa-solid fa-angle-right"></i> <span>Staff</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Staff Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Meet Our Leadership</h2>
+            </div>
+            
+            <div class="staff-grid" style="margin-bottom: 60px;">
+                <div class="staff-card">
+                    <img src="https://placehold.co/300x300/146C43/ffffff?text=Principal" alt="Principal" class="staff-img">
+                    <div class="staff-info">
+                        <h3 class="staff-name">Dr. Sarah Jenkins</h3>
+                        <p class="staff-role">Principal</p>
+                        <p style="font-size: 0.85rem; color: var(--text-light); margin-bottom: 10px;">Ph.D. Education Administration</p>
+                        <div class="staff-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <img src="https://placehold.co/300x300/2c3e50/ffffff?text=Vice+Principal" alt="Vice Principal" class="staff-img">
+                    <div class="staff-info">
+                        <h3 class="staff-name">Mr. David Okafor</h3>
+                        <p class="staff-role">Vice Principal (Academics)</p>
+                        <p style="font-size: 0.85rem; color: var(--text-light); margin-bottom: 10px;">M.Ed. Curriculum Development</p>
+                        <div class="staff-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <img src="https://placehold.co/300x300/D4AF37/ffffff?text=Admin" alt="Head of Admin" class="staff-img">
+                    <div class="staff-info">
+                        <h3 class="staff-name">Mrs. Emily Chen</h3>
+                        <p class="staff-role">Head of Administration</p>
+                        <p style="font-size: 0.85rem; color: var(--text-light); margin-bottom: 10px;">MBA, HR Management</p>
+                        <div class="staff-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-title">
+                <h2>Heads of Departments</h2>
+            </div>
+            
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <img src="https://placehold.co/300x300/333333/ffffff?text=HOD+Science" alt="HOD Science" class="staff-img">
+                    <div class="staff-info">
+                        <h3 class="staff-name">Prof. Robert Smith</h3>
+                        <p class="staff-role">HOD Science & STEM</p>
+                        <div class="staff-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <img src="https://placehold.co/300x300/333333/ffffff?text=HOD+Arts" alt="HOD Arts" class="staff-img">
+                    <div class="staff-info">
+                        <h3 class="staff-name">Ms. Fatima Bello</h3>
+                        <p class="staff-role">HOD Arts & Humanities</p>
+                        <div class="staff-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <img src="https://placehold.co/300x300/333333/ffffff?text=HOD+Sports" alt="HOD Sports" class="staff-img">
+                    <div class="staff-info">
+                        <h3 class="staff-name">Mr. Chidi Nwosu</h3>
+                        <p class="staff-role">Director of Sports</p>
+                        <div class="staff-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <img src="https://placehold.co/300x300/333333/ffffff?text=Counselor" alt="Counselor" class="staff-img">
+                    <div class="staff-info">
+                        <h3 class="staff-name">Dr. Anita Rose</h3>
+                        <p class="staff-role">School Counselor</p>
+                        <div class="staff-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span>Zenith Scholars</span>
+                    </a>
+                    <p>Empowering minds and shaping the future through quality education.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zenith Scholars. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top -->
+    <div class="scroll-top"><i class="fa-solid fa-arrow-up"></i></div>
+
+    <!-- Scripts -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

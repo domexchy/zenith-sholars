@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academics | Zenith Scholars</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .academic-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+        .academic-section.reverse {
+            direction: rtl;
+        }
+        .academic-section.reverse > * {
+            direction: ltr;
+        }
+        .curriculum-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .subject-list {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 15px;
+        }
+        .subject-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid var(--bg-gray);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .subject-list li i {
+            color: var(--secondary-gold);
+        }
+        @media screen and (max-width: 768px) {
+            .academic-section {
+                grid-template-columns: 1fr;
+            }
+            .academic-section.reverse {
+                direction: ltr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Zenith Scholars</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Admissions <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="admissions.html">Admission Process</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="academics.html" class="nav-link active">Academics</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Pages <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="news.html">News</a></li>
+                            <li><a href="events.html">Events</a></li>
+                            <li><a href="staff.html">Staff Directory</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Portal <i class="fa-solid fa-chevron-down" style="font-size:0.8rem; margin-left:5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="portal.html">Login</a></li>
+                            <li><a href="results.html">Results Checker</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="hamburger" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <div class="page-hero">
+        <div class="container fade-in">
+            <h1>Academics</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fa-solid fa-angle-right"></i> <span>Academics</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- School Sections -->
+    <section class="section-padding">
+        <div class="container">
+            
+            <div class="academic-section">
+                <div>
+                    <img src="https://placehold.co/600x400/146C43/ffffff?text=Primary+Education" alt="Primary School" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+                </div>
+                <div>
+                    <h2 style="margin-bottom: 20px; color: var(--primary-green);">Primary Section</h2>
+                    <p>Our primary section lays a solid foundation for lifelong learning. We focus on numeracy, literacy, and early scientific concepts in a playful and engaging environment.</p>
+                    <p>Class sizes are kept small to ensure individualized attention, and we integrate technology early to prepare students for the digital age.</p>
+                </div>
+            </div>
+
+            <div class="academic-section reverse">
+                <div>
+                    <img src="https://placehold.co/600x400/D4AF37/ffffff?text=Secondary+Education" alt="Secondary School" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+                </div>
+                <div>
+                    <h2 style="margin-bottom: 20px; color: var(--primary-green);">Secondary Section</h2>
+                    <p>In the secondary section, the curriculum becomes more rigorous. We prepare our students for national and international examinations while emphasizing critical thinking and leadership.</p>
+                    <p>Students have access to specialized laboratories and are encouraged to participate in project-based learning to solve real-world problems.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Curriculum -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Curriculum</h2>
+                <p>Comprehensive, broad-based, and globally competitive.</p>
+            </div>
+            
+            <div class="curriculum-grid">
+                <div class="card" style="padding: 30px;">
+                    <div style="font-size: 2.5rem; color: var(--primary-green); margin-bottom: 15px;"><i class="fa-solid fa-flask"></i></div>
+                    <h3>Sciences & STEM</h3>
+                    <p>A strong focus on Science, Technology, Engineering, and Mathematics.</p>
+                    <ul class="subject-list">
+                        <li><i class="fa-solid fa-check"></i> Physics & Chemistry</li>
+                        <li><i class="fa-solid fa-check"></i> Biology & Agricultural Science</li>
+                        <li><i class="fa-solid fa-check"></i> Computer Science & Robotics</li>
+                        <li><i class="fa-solid fa-check"></i> Advanced Mathematics</li>
+                    </ul>
+                </div>
+                <div class="card" style="padding: 30px;">
+                    <div style="font-size: 2.5rem; color: var(--secondary-gold); margin-bottom: 15px;"><i class="fa-solid fa-book"></i></div>
+                    <h3>Arts & Humanities</h3>
+                    <p>Developing creativity, communication, and social awareness.</p>
+                    <ul class="subject-list">
+                        <li><i class="fa-solid fa-check"></i> English Literature</li>
+                        <li><i class="fa-solid fa-check"></i> History & Geography</li>
+                        <li><i class="fa-solid fa-check"></i> Fine Arts & Music</li>
+                        <li><i class="fa-solid fa-check"></i> Foreign Languages (French, Spanish)</li>
+                    </ul>
+                </div>
+                <div class="card" style="padding: 30px;">
+                    <div style="font-size: 2.5rem; color: var(--primary-green); margin-bottom: 15px;"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Business & Vocational</h3>
+                    <p>Equipping students with practical skills for the modern economy.</p>
+                    <ul class="subject-list">
+                        <li><i class="fa-solid fa-check"></i> Economics & Accounting</li>
+                        <li><i class="fa-solid fa-check"></i> Business Studies</li>
+                        <li><i class="fa-solid fa-check"></i> Food & Nutrition</li>
+                        <li><i class="fa-solid fa-check"></i> Technical Drawing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- ... omitted for brevity in thought but written in full -->
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span>Zenith Scholars</span>
+                    </a>
+                    <p>Empowering minds and shaping the future through quality education, moral discipline, and academic excellence.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+                        <li><a href="admissions.html"><i class="fa-solid fa-angle-right"></i> Admissions</a></li>
+                        <li><a href="academics.html"><i class="fa-solid fa-angle-right"></i> Academics</a></li>
+                        <li><a href="gallery.html"><i class="fa-solid fa-angle-right"></i> Gallery</a></li>
+                        <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Student Portal</h4>
+                    <ul class="footer-links">
+                        <li><a href="portal.html"><i class="fa-solid fa-angle-right"></i> Student Login</a></li>
+                        <li><a href="portal.html"><i class="fa-solid fa-angle-right"></i> Parent Login</a></li>
+                        <li><a href="portal.html"><i class="fa-solid fa-angle-right"></i> Staff Login</a></li>
+                        <li><a href="results.html"><i class="fa-solid fa-angle-right"></i> Check Results</a></li>
+                        <li><a href="faq.html"><i class="fa-solid fa-angle-right"></i> FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fa-solid fa-location-dot"></i> 123 Education Blvd, City, Country</a></li>
+                        <li><a href="tel:08158701814"><i class="fa-solid fa-phone"></i> 08158701814</a></li>
+                        <li><a href="mailto:info@zenithscholars.edu"><i class="fa-solid fa-envelope"></i> info@zenithscholars.edu</a></li>
+                        <li><a href="#"><i class="fa-solid fa-clock"></i> Mon - Fri: 8:00 AM - 4:00 PM</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zenith Scholars. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top & Whatsapp -->
+    <div class="scroll-top"><i class="fa-solid fa-arrow-up"></i></div>
+    <a href="https://wa.me/08158701814" class="whatsapp-float" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+
+    <!-- Scripts -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
